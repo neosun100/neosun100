@@ -4,8 +4,8 @@
 </picture>
 
 <p align="center"><a href="https://play.neo.xin/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-galaxy-dark.svg"><img alt="Fly the galaxy: drag, zoom, click a star" src="assets/btn-galaxy.svg" width="24%"></picture></a>
-<a href="#-play"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-play-dark.svg"><img alt="Beat my bot: a move is one click" src="assets/btn-play.svg" width="24%"></picture></a>
-<a href="#-projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-projects-dark.svg"><img alt="Browse projects: sorted by domain" src="assets/btn-projects.svg" width="24%"></picture></a>
+<a href="#user-content--play"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-play-dark.svg"><img alt="Beat my bot: a move is one click" src="assets/btn-play.svg" width="24%"></picture></a>
+<a href="#user-content--projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-projects-dark.svg"><img alt="Browse projects: sorted by domain" src="assets/btn-projects.svg" width="24%"></picture></a>
 <a href="https://github.com/lexmount/moli/security/advisories/GHSA-f8v6-r4j4-f7r7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-security-dark.svg"><img alt="Security credit: a published advisory" src="assets/btn-security.svg" width="24%"></picture></a></p>
 
 I package open-source AI models for speech, vision and translation as Docker images with web UIs, REST APIs and MCP servers, so they can be self-hosted. I also build agent skills, MCP tools, and command-line and desktop utilities, such as a website-to-desktop-app converter and a GPU container dashboard. Upstream, I contribute browser-compatibility fixes to lexmount/moli.
