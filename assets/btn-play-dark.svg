@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="64" viewBox="0 0 212 64" role="img" aria-label="Beat my bot: a move is one click" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+<title>Beat my bot: a move is one click</title>
+<style>@keyframes run{to{stroke-dashoffset:-1000}}.e{animation:run 5s linear infinite}@keyframes nudge{50%{transform:translateX(4px)}}.a{animation:nudge 1.6s ease-in-out infinite}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1.5" y="1.5" width="209" height="61" rx="12" fill="#232322" stroke="#f472b6" stroke-opacity=".4" stroke-width="1.5"/>
+<rect class="e" x="1.5" y="1.5" width="209" height="61" rx="12" pathLength="1000" fill="none" stroke="#f472b6" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="140 860"/>
+<g transform="translate(16 20)" fill="none" stroke="#f472b6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" color="#f472b6"><rect x="2" y="3" width="20" height="18" rx="3"/><circle cx="8" cy="9" r="2"/><circle cx="16" cy="9" r="2"/><circle cx="8" cy="15" r="2"/><circle cx="16" cy="15" r="2" fill="currentColor"/></g>
+<text x="52" y="29" font-size="15" font-weight="700" fill="#f0efec">Beat my bot</text>
+<text x="52" y="47" font-size="11.5" fill="#c3c2b7">a move is one click</text>
+<path class="a" d="M188,26l6,6-6,6" fill="none" stroke="#f472b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>

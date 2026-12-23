@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="212" viewBox="0 0 432 212" role="img" aria-label="MuMuAINovel: An AI-powered novel writing assistant that generates outlines, characters, worldbuilding and chapters using OpenAI, Gemini or Claude models." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+<title>MuMuAINovel: An AI-powered novel writing assistant that generates outlines, characters, worldbuilding and chapters using OpenAI, Gemini or Claude models.</title>
+<style>@keyframes eq{50%{transform:scaleY(.25)}}.q{transform-box:fill-box;transform-origin:50% 50%;animation:eq 1.2s ease-in-out infinite}@keyframes scan{50%{transform:translateX(330px)}}.n{animation:scan 5s ease-in-out infinite}@keyframes tok{0%,100%{opacity:.9}50%{opacity:.2}}.k{animation:tok 2.4s ease-in-out infinite}@keyframes flow{to{stroke-dashoffset:-60}}.f{animation:flow 1.6s linear infinite}@keyframes cur{0%,100%{transform:translate(0,0)}40%,55%{transform:translate(210px,-14px)}}.c{animation:cur 5s ease-in-out infinite}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="k"><rect x="1" y="1" width="430" height="210" rx="14"/></clipPath>
+<g clip-path="url(#k)"><rect width="432" height="212" fill="#232322"/>
+<g transform="translate(0 146)"><rect width="432" height="66" fill="#a78bfa" fill-opacity=".09"/>
+<rect class="k" x="22" y="12" width="38" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-2.09s"/>
+<rect class="k" x="65" y="12" width="21" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.88s"/>
+<rect class="k" x="91" y="12" width="10" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.76s"/>
+<rect class="k" x="106" y="12" width="23" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.68s"/>
+<rect class="k" x="133" y="12" width="40" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.55s"/>
+<rect class="k" x="178" y="12" width="28" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.33s"/>
+<rect class="k" x="212" y="12" width="26" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.17s"/>
+<rect class="k" x="243" y="12" width="37" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.01s"/>
+<rect class="k" x="285" y="12" width="36" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.81s"/>
+<rect class="k" x="326" y="12" width="43" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.61s"/>
+<rect class="k" x="374" y="12" width="20" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.38s"/>
+<rect class="k" x="22" y="28" width="30" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.83s"/>
+<rect class="k" x="57" y="28" width="32" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.65s"/>
+<rect class="k" x="94" y="28" width="25" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.48s"/>
+<rect class="k" x="124" y="28" width="28" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.33s"/>
+<rect class="k" x="157" y="28" width="40" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.17s"/>
+<rect class="k" x="202" y="28" width="43" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.95s"/>
+<rect class="k" x="250" y="28" width="33" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.71s"/>
+<rect class="k" x="288" y="28" width="31" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.53s"/>
+<rect class="k" x="325" y="28" width="34" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.35s"/>
+<rect class="k" x="363" y="28" width="19" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.16s"/>
+<rect class="k" x="388" y="28" width="22" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.04s"/>
+<rect class="k" x="22" y="44" width="19" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.56s"/>
+<rect class="k" x="46" y="44" width="40" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.44s"/>
+<rect class="k" x="91" y="44" width="20" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.22s"/>
+<rect class="k" x="116" y="44" width="15" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.10s"/>
+<rect class="k" x="136" y="44" width="28" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-1.00s"/>
+<rect class="k" x="169" y="44" width="40" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.84s"/>
+<rect class="k" x="213" y="44" width="34" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.63s"/>
+<rect class="k" x="253" y="44" width="40" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.43s"/>
+<rect class="k" x="297" y="44" width="23" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.22s"/>
+<rect class="k" x="325" y="44" width="13" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-0.08s"/>
+<rect class="k" x="343" y="44" width="37" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-2.39s"/>
+<rect class="k" x="385" y="44" width="19" height="10" rx="3" fill="#a78bfa" opacity=".7" style="animation-delay:-2.19s"/>
+</g></g>
+<rect x="1" y="1" width="430" height="210" rx="14" fill="none" stroke="#a78bfa" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="22" y="38" font-size="20.0" font-weight="800" fill="#f0efec">MuMuAINovel</text>
+<text x="410" y="38" text-anchor="end" font-size="16" font-weight="700" fill="#a78bfa">★ 28</text>
+<text x="22" y="59" font-size="12" font-weight="600" fill="#a78bfa">LLM apps · Python</text>
+<text x="22" y="84" font-size="13" fill="#c3c2b7">An AI-powered novel writing assistant that generates</text>
+<text x="22" y="103" font-size="13" fill="#c3c2b7">outlines, characters, worldbuilding and chapters using</text>
+<text x="22" y="122" font-size="13" fill="#c3c2b7">OpenAI, Gemini or Claude models.</text>
+</svg>

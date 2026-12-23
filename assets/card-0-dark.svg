@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="212" viewBox="0 0 432 212" role="img" aria-label="DeepSeek-OCR-WebUI: A self-hosted web UI and API that runs DeepSeek-OCR-2 to extract text from documents and images on NVIDIA, Apple Silicon or CPU." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+<title>DeepSeek-OCR-WebUI: A self-hosted web UI and API that runs DeepSeek-OCR-2 to extract text from documents and images on NVIDIA, Apple Silicon or CPU.</title>
+<style>@keyframes eq{50%{transform:scaleY(.25)}}.q{transform-box:fill-box;transform-origin:50% 50%;animation:eq 1.2s ease-in-out infinite}@keyframes scan{50%{transform:translateX(330px)}}.n{animation:scan 5s ease-in-out infinite}@keyframes tok{0%,100%{opacity:.9}50%{opacity:.2}}.k{animation:tok 2.4s ease-in-out infinite}@keyframes flow{to{stroke-dashoffset:-60}}.f{animation:flow 1.6s linear infinite}@keyframes cur{0%,100%{transform:translate(0,0)}40%,55%{transform:translate(210px,-14px)}}.c{animation:cur 5s ease-in-out infinite}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="k"><rect x="1" y="1" width="430" height="210" rx="14"/></clipPath>
+<g clip-path="url(#k)"><rect width="432" height="212" fill="#232322"/>
+<g transform="translate(0 146)"><rect width="432" height="66" fill="#4ade80" fill-opacity=".09"/>
+<rect x="24" y="16" width="26" height="6" rx="2" fill="#4ade80" fill-opacity="0.39"/>
+<rect x="24" y="30" width="24" height="6" rx="2" fill="#4ade80" fill-opacity="0.29"/>
+<rect x="24" y="44" width="18" height="6" rx="2" fill="#4ade80" fill-opacity="0.37"/>
+<rect x="60" y="16" width="16" height="6" rx="2" fill="#4ade80" fill-opacity="0.40"/>
+<rect x="60" y="30" width="20" height="6" rx="2" fill="#4ade80" fill-opacity="0.47"/>
+<rect x="60" y="44" width="18" height="6" rx="2" fill="#4ade80" fill-opacity="0.26"/>
+<rect x="92" y="16" width="26" height="6" rx="2" fill="#4ade80" fill-opacity="0.38"/>
+<rect x="92" y="30" width="30" height="6" rx="2" fill="#4ade80" fill-opacity="0.40"/>
+<rect x="92" y="44" width="31" height="6" rx="2" fill="#4ade80" fill-opacity="0.26"/>
+<rect x="141" y="16" width="28" height="6" rx="2" fill="#4ade80" fill-opacity="0.43"/>
+<rect x="141" y="30" width="37" height="6" rx="2" fill="#4ade80" fill-opacity="0.53"/>
+<rect x="141" y="44" width="33" height="6" rx="2" fill="#4ade80" fill-opacity="0.31"/>
+<rect x="194" y="16" width="23" height="6" rx="2" fill="#4ade80" fill-opacity="0.50"/>
+<rect x="194" y="30" width="20" height="6" rx="2" fill="#4ade80" fill-opacity="0.38"/>
+<rect x="194" y="44" width="30" height="6" rx="2" fill="#4ade80" fill-opacity="0.47"/>
+<rect x="237" y="16" width="33" height="6" rx="2" fill="#4ade80" fill-opacity="0.32"/>
+<rect x="237" y="30" width="39" height="6" rx="2" fill="#4ade80" fill-opacity="0.55"/>
+<rect x="237" y="44" width="24" height="6" rx="2" fill="#4ade80" fill-opacity="0.30"/>
+<rect x="289" y="16" width="14" height="6" rx="2" fill="#4ade80" fill-opacity="0.51"/>
+<rect x="289" y="30" width="16" height="6" rx="2" fill="#4ade80" fill-opacity="0.58"/>
+<rect x="289" y="44" width="13" height="6" rx="2" fill="#4ade80" fill-opacity="0.54"/>
+<rect x="318" y="16" width="44" height="6" rx="2" fill="#4ade80" fill-opacity="0.42"/>
+<rect x="318" y="30" width="30" height="6" rx="2" fill="#4ade80" fill-opacity="0.51"/>
+<rect x="318" y="44" width="32" height="6" rx="2" fill="#4ade80" fill-opacity="0.48"/>
+<rect x="377" y="16" width="26" height="6" rx="2" fill="#4ade80" fill-opacity="0.35"/>
+<rect x="377" y="30" width="29" height="6" rx="2" fill="#4ade80" fill-opacity="0.26"/>
+<rect x="377" y="44" width="28" height="6" rx="2" fill="#4ade80" fill-opacity="0.40"/>
+<g class="n"><rect x="22" y="8" width="58" height="50" rx="4" fill="#4ade80" fill-opacity=".14" stroke="#4ade80" stroke-width="2"/><path d="M51,8v50" stroke="#4ade80" stroke-width="2"/></g>
+</g></g>
+<rect x="1" y="1" width="430" height="210" rx="14" fill="none" stroke="#4ade80" stroke-opacity=".45" stroke-width="1.5"/>
+<text x="22" y="38" font-size="20.0" font-weight="800" fill="#f0efec">DeepSeek-OCR-WebUI</text>
+<text x="410" y="38" text-anchor="end" font-size="16" font-weight="700" fill="#4ade80">★ 453</text>
+<text x="22" y="59" font-size="12" font-weight="600" fill="#4ade80">Vision &amp; video AI · TypeScript</text>
+<text x="22" y="84" font-size="13" fill="#c3c2b7">A self-hosted web UI and API that runs DeepSeek-OCR-2</text>
+<text x="22" y="103" font-size="13" fill="#c3c2b7">to extract text from documents and images on NVIDIA,</text>
+<text x="22" y="122" font-size="13" fill="#c3c2b7">Apple Silicon or CPU.</text>
+</svg>

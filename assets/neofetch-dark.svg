@@ -67,21 +67,21 @@
 <text x="250.0" y="116" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">Location   </text>
 <text x="329.8" y="116" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve">Hong Kong (GMT+8)</text>
 <text x="250.0" y="136" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">Projects   </text>
-<text data-stat="n_total" x="329.8" y="136" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">295</text>
+<text data-stat="n_total" x="329.8" y="136" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">345</text>
 <text x="351.5" y="136" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve"> total · </text>
-<text data-stat="n_public" x="416.8" y="136" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">97</text>
-<text x="431.2" y="136" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve"> public · </text>
-<text data-stat="n_private" x="503.8" y="136" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">198</text>
-<text x="525.5" y="136" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve"> private</text>
+<text data-stat="n_public" x="416.8" y="136" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">100</text>
+<text x="438.5" y="136" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve"> public · </text>
+<text data-stat="n_private" x="511.0" y="136" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">245</text>
+<text x="532.8" y="136" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve"> private</text>
 <text x="250.0" y="156" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">Commits    </text>
-<text data-stat="commits_12m" x="329.8" y="156" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">19,838</text>
+<text data-stat="commits_12m" x="329.8" y="156" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">34,977</text>
 <text x="373.2" y="156" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve"> past year · </text>
-<text data-stat="active_days_12m" x="467.5" y="156" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">235</text>
+<text data-stat="active_days_12m" x="467.5" y="156" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">284</text>
 <text x="489.2" y="156" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve"> active days</text>
 <text x="250.0" y="176" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">Streak     </text>
 <text data-stat="streak_longest" x="329.8" y="176" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">97</text>
 <text x="344.2" y="176" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve"> days longest · </text>
-<text data-stat="streak_current" x="460.2" y="176" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">44</text>
+<text data-stat="streak_current" x="460.2" y="176" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">91</text>
 <text x="474.8" y="176" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve"> current</text>
 <text x="250.0" y="196" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">Languages  </text>
 <text x="329.8" y="196" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve">Python · TypeScript · JavaScript · HTML</text>
@@ -90,8 +90,8 @@
 <text x="250.0" y="236" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">Security   </text>
 <text x="329.8" y="236" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve">GHSA-f8v6-r4j4-f7r7 (Reporter)</text>
 <text x="250.0" y="256" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">Upstream   </text>
-<text data-stat="n_contributions" x="329.8" y="256" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">4</text>
-<text x="337.0" y="256" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve"> merged PRs</text>
+<text data-stat="n_contributions" x="329.8" y="256" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">14</text>
+<text x="344.2" y="256" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve"> merged PRs</text>
 <text x="250.0" y="276" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="700" fill="#3987e5" xml:space="preserve">Stack      </text>
 <text x="329.8" y="276" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" fill="#f0efec" xml:space="preserve">Python · Docker · CUDA · FastAPI · MCP · PyTorch</text>
 <rect x="250" y="304" width="24" height="14" fill="#383835"/>

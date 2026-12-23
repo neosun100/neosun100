@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="64" viewBox="0 0 212 64" role="img" aria-label="Browse projects: sorted by domain" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+<title>Browse projects: sorted by domain</title>
+<style>@keyframes run{to{stroke-dashoffset:-1000}}.e{animation:run 5s linear infinite}@keyframes nudge{50%{transform:translateX(4px)}}.a{animation:nudge 1.6s ease-in-out infinite}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1.5" y="1.5" width="209" height="61" rx="12" fill="#232322" stroke="#a78bfa" stroke-opacity=".4" stroke-width="1.5"/>
+<rect class="e" x="1.5" y="1.5" width="209" height="61" rx="12" pathLength="1000" fill="none" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="140 860"/>
+<g transform="translate(16 20)" fill="none" stroke="#a78bfa" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" color="#a78bfa"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></g>
+<text x="52" y="29" font-size="15" font-weight="700" fill="#f0efec">Browse projects</text>
+<text x="52" y="47" font-size="11.5" fill="#c3c2b7">sorted by domain</text>
+<path class="a" d="M188,26l6,6-6,6" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
