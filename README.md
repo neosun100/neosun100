@@ -1,14 +1,17 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img alt="Neo 孫 — 100 public projects, 959 stars" src="assets/hero.svg">
-</picture>
+<img alt="Neo 孫: 100 public projects, 959 stars" src="assets/hero.svg" width="880" height="380">
 
-<p align="center"><a href="https://play.neo.xin/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-galaxy-dark.svg"><img alt="Fly the galaxy: drag, zoom, click a star" src="assets/btn-galaxy.svg" width="24%"></picture></a>
-<a href="#user-content--play"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-play-dark.svg"><img alt="Beat my bot: a move is one click" src="assets/btn-play.svg" width="24%"></picture></a>
-<a href="#user-content--projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-projects-dark.svg"><img alt="Browse projects: sorted by domain" src="assets/btn-projects.svg" width="24%"></picture></a>
-<a href="https://github.com/lexmount/moli/security/advisories/GHSA-f8v6-r4j4-f7r7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-security-dark.svg"><img alt="Security credit: a published advisory" src="assets/btn-security.svg" width="24%"></picture></a></p>
+<p align="center"><a href="https://play.neo.xin/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-galaxy-dark.svg"><img alt="Fly the galaxy: drag, zoom, click a star" src="assets/btn-galaxy.svg" width="200" height="60"></picture></a>
+<a href="#user-content--play"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-play-dark.svg"><img alt="Beat my bot: a move is one click" src="assets/btn-play.svg" width="200" height="60"></picture></a>
+<a href="#user-content--projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-projects-dark.svg"><img alt="Browse projects: sorted by domain" src="assets/btn-projects.svg" width="200" height="60"></picture></a>
+<a href="https://github.com/lexmount/moli/security/advisories/GHSA-f8v6-r4j4-f7r7"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-security-dark.svg"><img alt="Security credit: a published advisory" src="assets/btn-security.svg" width="200" height="60"></picture></a></p>
 
 I package open-source AI models for speech, vision and translation as Docker images with web UIs, REST APIs and MCP servers, so they can be self-hosted. I also build agent skills, MCP tools, and command-line and desktop utilities, such as a website-to-desktop-app converter and a GPU container dashboard. Upstream, I contribute browser-compatibility fixes to lexmount/moli.
+
+## 🎮 Play
+
+**Connect Four, everyone who visits against my bot.** Click a column to drop a cyan disc. The bot answers in pink.
+
+<p align="center"><img align="top" src="https://play.neo.xin/c4/head.svg" width="84%" alt="Connect Four: whose turn it is and the score so far"><br><a href="https://play.neo.xin/c4/play/0"><img align="top" src="https://play.neo.xin/c4/col/0.svg" width="12%" alt="Drop a disc in column 1"></a><a href="https://play.neo.xin/c4/play/1"><img align="top" src="https://play.neo.xin/c4/col/1.svg" width="12%" alt="Drop a disc in column 2"></a><a href="https://play.neo.xin/c4/play/2"><img align="top" src="https://play.neo.xin/c4/col/2.svg" width="12%" alt="Drop a disc in column 3"></a><a href="https://play.neo.xin/c4/play/3"><img align="top" src="https://play.neo.xin/c4/col/3.svg" width="12%" alt="Drop a disc in column 4"></a><a href="https://play.neo.xin/c4/play/4"><img align="top" src="https://play.neo.xin/c4/col/4.svg" width="12%" alt="Drop a disc in column 5"></a><a href="https://play.neo.xin/c4/play/5"><img align="top" src="https://play.neo.xin/c4/col/5.svg" width="12%" alt="Drop a disc in column 6"></a><a href="https://play.neo.xin/c4/play/6"><img align="top" src="https://play.neo.xin/c4/col/6.svg" width="12%" alt="Drop a disc in column 7"></a><br><img align="top" src="https://play.neo.xin/c4/foot.svg" width="84%" alt="Recent moves, by country"></p>
 
 ## 🚀 Start here
 
@@ -18,12 +21,6 @@ I package open-source AI models for speech, vision and translation as Docker ima
 <a href="https://github.com/neosun100/MuMuAINovel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-3-dark.svg"><img alt="MuMuAINovel: An AI-powered novel writing assistant that generates outlines, characters, worldbuilding and chapters using OpenAI, Gemini or Claude models." src="assets/card-3.svg" width="49%"></picture></a>
 <a href="https://github.com/neosun100/supertonic-tts-enhanced"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-4-dark.svg"><img alt="supertonic-tts-enhanced: An enhanced packaging of the Supertonic on-device TTS system that bundles it in a Docker image with a FastAPI server and a Streamlit web UI." src="assets/card-4.svg" width="49%"></picture></a>
 <a href="https://github.com/neosun100/kokoro-tts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-5-dark.svg"><img alt="kokoro-tts: All-in-one Docker image for Kokoro-82M text-to-speech with a web UI, REST API, WebSocket, streaming, batch and MCP." src="assets/card-5.svg" width="49%"></picture></a></p>
-
-## 🎮 Play
-
-**Connect Four, everyone who visits against my bot.** Click a column to drop a cyan disc. The bot answers in pink.
-
-<p align="center"><img align="top" src="https://play.neo.xin/c4/head.svg" width="84%" alt="Connect Four: whose turn it is and the score so far"><br><a href="https://play.neo.xin/c4/play/0"><img align="top" src="https://play.neo.xin/c4/col/0.svg" width="12%" alt="Drop a disc in column 1"></a><a href="https://play.neo.xin/c4/play/1"><img align="top" src="https://play.neo.xin/c4/col/1.svg" width="12%" alt="Drop a disc in column 2"></a><a href="https://play.neo.xin/c4/play/2"><img align="top" src="https://play.neo.xin/c4/col/2.svg" width="12%" alt="Drop a disc in column 3"></a><a href="https://play.neo.xin/c4/play/3"><img align="top" src="https://play.neo.xin/c4/col/3.svg" width="12%" alt="Drop a disc in column 4"></a><a href="https://play.neo.xin/c4/play/4"><img align="top" src="https://play.neo.xin/c4/col/4.svg" width="12%" alt="Drop a disc in column 5"></a><a href="https://play.neo.xin/c4/play/5"><img align="top" src="https://play.neo.xin/c4/col/5.svg" width="12%" alt="Drop a disc in column 6"></a><a href="https://play.neo.xin/c4/play/6"><img align="top" src="https://play.neo.xin/c4/col/6.svg" width="12%" alt="Drop a disc in column 7"></a><br><img align="top" src="https://play.neo.xin/c4/foot.svg" width="84%" alt="Recent moves, by country"></p>
 
 ## 🌌 Project galaxy
 
